@@ -1,140 +1,50 @@
 <div align="center">
 
-# 👨‍💻 Héctor Sosa
-### Software Engineer · Full Stack Developer
+# Hector J. Sosa
+
+### Full Stack Software Engineer
+
+Secure enterprise platforms with .NET, C#, React, Next.js and Azure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-j-sosa-a81a6321b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hectorsosa931@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ellie-jane.vercel.app/)
+[![Live demo](https://img.shields.io/badge/Live_demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ellie-jane.vercel.app/)
 
 </div>
 
----
+## About me
 
-## 🚀 About Me
+I build enterprise software end to end, from SQL Server and .NET APIs to React and Next.js interfaces. I'm involved from requirements and architecture through CI/CD, production deployment and support.
 
-Software Engineer with **several years of experience** building enterprise solutions across both **Backend (.NET / C#)** and **Frontend (React / Next.js / React Native / Vue.js)**.
+Based in Santo Domingo, Dominican Republic. Spanish (native), English (professional).
 
-Experienced in API integrations and building modern UI designs.
-Passionate about Clean Code, SOLID principles, sound architectural practices, and delivering efficient software that creates real value.
-Intermediate-level data science background with Python using NumPy, Pandas, and Power BI — implementing NLP, Random Forest, PCA, Deep Learning, and Supervised Learning, as well as Web Scraping.
-Frameworks used include FastAPI, Flask, and Django.
-Code First — Entity Framework.
+## Selected work
 
-```text
-Frontend  ████████████████████░░  90%
-Backend   ███████████████████░░░  80%
-Cloud     ██████████████░░░░░░░░  65%
-```
+These projects were built for companies, so their code is private.
 
----
+| Project | What I did | Stack |
+|---|---|---|
+| **Maturity Level**<br>Cybersecurity compliance platform (NIST / CIS) | APIs, assessment dashboards, Azure AD authentication and automated daily vulnerability logging | .NET, Next.js, SQL Server, Azure Functions |
+| **Tienda DAC**<br>E-commerce for Claro dealers | Discounts, promotions, delivery points and orders, with role-based access and reCAPTCHA | .NET, Vue.js, Buefy |
+| **AFP Siembra Kiosk**<br>Biometric self-service | Touch-screen interface, device management and biometric authentication integration | .NET, Next.js, Redux, Framer Motion |
 
-## 🛠️ Tech Stack
+## Public code
 
-### Backend
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+- [AlquiMoveRD](https://github.com/HectorSosa19/AlquiMoveRD): mobility rental web app (scooters, bikes, ATVs) with renter, owner, hotel and admin areas (Next.js, TypeScript, Tailwind CSS)
+- [Shop_Repo](https://github.com/HectorSosa19/Shop_Repo): Ellie-Jane online store front end (Next.js, TypeScript, Chakra UI, Framer Motion). [Live demo](https://ellie-jane.vercel.app/)
+- [AzureFunction](https://github.com/HectorSosa19/AzureFunction): scheduled function that downloads the public CVE list (C#, Azure Functions)
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Tech stack
 
-### UI & State Management
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Chakra UI](https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+**Backend:** .NET Web API, C#, Python, Entity Framework, SQL Server, MySQL
 
-### Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Frontend:** React, Next.js, Vue.js, React Native, TypeScript, Redux, Tailwind CSS, Chakra UI
 
----
+**Cloud and DevOps:** Azure (AD, AD B2C, Functions), Azure DevOps, CI/CD, GitLab
 
-## 💼 Professional Experience
+**Security and architecture:** OWASP, NIST and CIS standards, JWT, OAuth2, Domain-Driven Design
 
-### 🏢 Solvex Dominicana — Software Engineer
-**📅 April 2021 – Present · Santo Domingo, D.R.**
+## Education
 
-Full-stack enterprise development, involved in requirements analysis, architecture design (Onion Architecture, Clean Architecture, Hexagonal Architecture), REST API development, and modern UI implementation. Responsible for performance optimization, security implementation following OWASP guidelines, test automation scripting with Python, and CI/CD deployment management.
-
----
-
-## 🔥 Featured Projects
-
-### 🔐 Maturity Level — Security Dashboard
-
-Enterprise cybersecurity maturity assessment platform based on **NIST and CIS** standards.
-
-| Area | Technologies |
-|------|-------------|
-| Backend | .NET Web API, Azure AD, SQL Server |
-| Frontend | Next.js, Azure AD B2C, modular components |
-| Cloud | Azure Functions, Timer Trigger, Automated Web Scraping |
-
-- ✅ REST APIs and services with Azure AD integration
-- ✅ Interactive dashboards with security control assessments
-- ✅ Daily vulnerability report automation with Azure Functions
-- ✅ SQL query optimization and data load performance improvements
-
----
-
-### 📱 Claro Dealers — DAC Store
-
-E-commerce portal for Claro distributors with order management, discounts, and delivery point handling.
-
-| Area | Technologies |
-|------|-------------|
-| Backend | .NET Web API, REST endpoints, business logic |
-| Frontend | Vue.js, Buefy/Bootstrap, lazy loading |
-| Security | reCAPTCHA, authentication, authorization, route protection, version migration |
-
-- ✅ Discount modules, delivery points, and promotional offers
-- ✅ Advanced security: authentication, role control, and reCAPTCHA
-- ✅ Performance optimization through lazy loading and refactoring
-
----
-
-### AFP Siembra Kiosk
-Self-service application for physical kiosk terminals with biometric authentication.
-
-| Area | Technologies |
-|------|-------------|
-| Backend | .NET, device management (GUID), biometric authentication |
-| Frontend | Next.js, Framer Motion, Redux, touch screens |
-
-- ✅ Highly interactive interface with Framer Motion animations
-- ✅ Biometric authentication integration and GUID management
-- ✅ Optimized for high-traffic kiosk environments
-
----
-
-## 🎓 Education
-
-| Institution | Degree | Country |
-|-------------|--------|---------|
-| 🎓 Universidad Iberoamericana (UNIBE) | B.S. in Computer Technologies Engineering | Dom. Rep. |
-| 🎓 Instituto Tecnológico de las Américas (ITLA) | Software Technician / Software Developer | Dom. Rep. |
-| 🏫 Centro Educativo María Inmaculada (CEMI) | IT Technician | Dom. Rep. |
-| 🌐 The English Center | English as a Second Language | Dom. Rep. |
-
----
-
-<div align="center">
-
-**💡 Always learning · Always building**
-
-*Santo Domingo, Dominican Republic 🇩🇴*
-
-</div>
+- **Information and Communication Technology Engineering** (in progress), Universidad Iberoamericana (UNIBE)
+- **Technologist Degree in Software Development**, with honors, Instituto Tecnológico de las Américas (ITLA)
