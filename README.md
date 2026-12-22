@@ -33,6 +33,7 @@ These projects were built for companies, so their code is private.
 - [AlquiMoveRD](https://github.com/HectorSosa19/AlquiMoveRD): mobility rental web app (scooters, bikes, ATVs) with renter, owner, hotel and admin areas (Next.js, TypeScript, Tailwind CSS)
 - [Shop_Repo](https://github.com/HectorSosa19/Shop_Repo): Ellie-Jane online store front end (Next.js, TypeScript, Chakra UI, Framer Motion). [Live demo](https://ellie-jane.vercel.app/)
 - [AzureFunction](https://github.com/HectorSosa19/AzureFunction): scheduled function that downloads the public CVE list (C#, Azure Functions)
+- [NextJs-Movies](https://github.com/HectorSosa19/NextJs-Movies): mobile app that shows movies from The Movie Database (React Native, TypeScript)
 
 ## Tech stack
 
