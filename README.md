@@ -8,7 +8,6 @@ Secure enterprise platforms with .NET, C#, React, Next.js and Azure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hector-j-sosa-a81a6321b/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hectorsosa931@gmail.com)
-[![Live demo](https://img.shields.io/badge/Live_demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ellie-jane.vercel.app/)
 
 </div>
 
@@ -30,7 +29,7 @@ These projects were built for companies, so their code is private.
 
 ## Public code
 
-- [AlquiMoveRD](https://github.com/HectorSosa19/AlquiMoveRD): mobility rental web app (scooters, bikes, ATVs) with renter, owner, hotel and admin areas (Next.js, TypeScript, Tailwind CSS)
+- [AlquiMoveRD](https://github.com/HectorSosa19/AlquiMoveRD): mobility rental web app (scooters, bikes, ATVs) with renter, owner, hotel and admin areas (Next.js, TypeScript, Tailwind CSS). [Live demo](https://alqui-move-rd.vercel.app/)
 - [Shop_Repo](https://github.com/HectorSosa19/Shop_Repo): Ellie-Jane online store front end (Next.js, TypeScript, Chakra UI, Framer Motion). [Live demo](https://ellie-jane.vercel.app/)
 - [AzureFunction](https://github.com/HectorSosa19/AzureFunction): scheduled function that downloads the public CVE list (C#, Azure Functions)
 - [NextJs-Movies](https://github.com/HectorSosa19/NextJs-Movies): mobile app that shows movies from The Movie Database (React Native, TypeScript)
